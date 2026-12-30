@@ -1,8 +1,10 @@
-﻿name: Build Flutter APK
+name: Build Flutter APK
+
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,5 +25,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: harvest-crate-estimator-apk
+          name: recycling-symbol-decoder-apk
           path: Common-Template-main/Source-Code/build/app/outputs/flutter-apk/app-release.apk
